@@ -27,6 +27,21 @@ For each model it shows the value of the newest run covering that time, and in b
 
 The legend shows each model's name in bold and in the colour of its lines, with its number of runs, and "Observed" in orange. **Tap a name** to hide that model: its lines, dots and readout leave the charts, and its **map layer, wind barbs and caption leave the map**, which is the way to see a layer that lies under another one. Tap again to show it. The names turn grey while a model is hidden. Choosing another point shows everything again.
 
+## Evaluation
+
+The link **Evaluation** at the right end of the title row opens a pop-up that puts numbers on how the models have done lately at the chosen point. It covers the lower part of the screen, the charts included, so the map stays visible above it; tapping another point or a station on the map closes it, and so does the **✕**. Drag the grip in its **top right** corner to move its top and right edges and the grip in its **bottom left** corner to move its bottom and left edges. The contents scroll.
+
+![Evaluation](img/evaluation.png){ width=320 }
+
+All windows end now, at the moment of the calculation (shown in the title), and the numbers are kept for 15 minutes before they are calculated again.
+
+- **Observed** (stations only): the mean of the measurements over the last 1, 6 and 24 hours, with the lowest and highest value beside it, for wind, gust, direction and temperature. A direction is a circular mean, and σ is its circular standard deviation in degrees.
+- **Models against measurements**: choose Wind, Gust, Direction or Temp. The table gives, for every model, the **bias** (mean of model minus measurement) and the **RMSE** (root mean square error) over the last 1 and 24 hours, and under it the length of the data and the number of pairs. A direction difference is taken the short way round, so 359° against 1° is −2°. The **rank** in the circle is the position in the 24-hour RMSE, 1 being the best; the model tables below follow that order, and the rank is by wind speed (or, when there is none, the first variable that has a comparison).
+- **Box plot**: the distribution of each model's values at the times of the measurements over the last 24 hours, next to the measurements themselves (for direction the box shows the model minus measurement difference instead). The box spans the quartiles, the bar is the median and the whiskers reach the lowest and highest value.
+- **One table per model** with the same means and ranges, from the newest run that reaches each time (the one the readout shows), so a model is judged by its best and latest forecast for that moment, not by a fixed lead time.
+
+A point that is not a station has no measurements, so it shows only the model tables. Models that are hidden in the legend are still included.
+
 ## Zoom
 
 **Two fingers** zoom and pan the shared time axis. Speed rescales to what is in view and hourly ticks appear when zoomed in. **Tap for now** resets the axis.
