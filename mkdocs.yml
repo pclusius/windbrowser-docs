@@ -22,6 +22,7 @@ nav:
   - Tiles: tiles.md
   - ARPEGE and the key: arpege.md
   - MEPS and the ensemble: meps.md
+  - AIFS and ICON-EU: open-meteo.md
   - Routing: routing.md
   - Stations: stations.md
   - Settings: settings.md

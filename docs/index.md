@@ -35,6 +35,7 @@ The chapters follow the order in which you will use the app:
 4. [Tiles](tiles.md): manage your areas.
 5. [ARPEGE and the key](arpege.md): Météo-France's model and its key.
    [MEPS and the ensemble](meps.md): MET Norway's model and its ensemble band.
+   [AIFS and ICON-EU](open-meteo.md): two more models in the charts.
 6. [Stations](stations.md): observed wind.
 7. [Routing](routing.md): plan a passage on your own route, or let the app find the best route and departure.
 8. [Settings](settings.md)

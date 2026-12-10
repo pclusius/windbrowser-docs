@@ -7,6 +7,7 @@
 ## Reading the charts
 
 - **Speed chart** (top): each run is one line. HARMONIE is blue and solid; MEPS is pink with short dashes; ARPEGE is green with long and short dashes; ECMWF-IFS is purple and dashed. Older runs are paler, the newest is darkest. With only one model the legend reads "Forecast runs, old → new".
+- **AIFS and ICON-EU**: with **AIFS and ICON-EU in the charts (Open-Meteo)** ticked in the menu, ECMWF-AIFS (orange) and ICON-EU (ochre) runs for the tapped place join the charts; see [AIFS and ICON-EU](open-meteo.md).
 - **Ensemble band**: with **MEPS ensemble spread in the charts** ticked in the menu, a pink shaded band shows the mean of the 30 MEPS members and one standard deviation on each side; see [MEPS](meps.md).
 - **Direction chart**: shown as dots, never lines, because 359 and 1 degrees are neighbours.
 - **Speed / Gust / Temp toggle**: small switch in the corner of the speed chart. Gust exists for HARMONIE, MEPS and ARPEGE and temperature (2 m air temperature, in °C) for ECMWF-IFS, MEPS and ARPEGE; each option is greyed out where no run has it. Choosing **Temp** also turns the map's colours to temperature (see [The map](map.md)). If you tap a point that no temperature forecast covers, the chart and the map go back to speed.

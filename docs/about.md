@@ -11,7 +11,7 @@ WindBrowser keeps forecast runs for comparison. The version is shown in the menu
 
 ## Data and credits
 
-- Forecasts: **Finnish Meteorological Institute** open data (HARMONIE and ECMWF IFS), **Météo-France** (ARPEGE; Open Licence 2.0, through the Météo-France API with your own key) and **MET Norway** (MEPS, from thredds.met.no; Norwegian Licence for Open Government Data and CC BY 4.0).
+- Forecasts: **Finnish Meteorological Institute** open data (HARMONIE and ECMWF IFS), **Météo-France** (ARPEGE; Open Licence 2.0, through the Météo-France API with your own key), **MET Norway** (MEPS, from thredds.met.no; Norwegian Licence for Open Government Data and CC BY 4.0), and for the chart-only models **Open-Meteo.com** (ECMWF-AIFS and DWD ICON-EU, CC BY 4.0, free for non-commercial use).
 - Observations: FMI, SMHI, DMI, Marine Helsinki, TalTech and the Estonian Environment Agency (ilmateenistus.ee). Licences are listed in the app.
 - Coastline: OpenStreetMap contributors (land polygons) and Natural Earth.
 - Place names: GeoNames (CC BY 4.0).
