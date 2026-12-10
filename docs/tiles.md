@@ -6,7 +6,7 @@ An area you download is called a **tile**. You can have as many as you like, num
 
 ## The tile list
 
-Each row shows the tile's number (blue badge HARMONIE, green ARPEGE, purple ECMWF-IFS), model, state, size, number of runs and newest run, for example `HARMONIE · active · 4.9 MB · 9 runs · 4 Nov 08:00`. An ARPEGE tile also shows its forecast length, for example `ARPEGE 3 d · active`. Tap a row to zoom the map to that tile.
+Each row shows the tile's number (blue badge HARMONIE, pink MEPS, green ARPEGE, purple ECMWF-IFS), model, state, size, number of runs and newest run, for example `HARMONIE · active · 4.9 MB · 9 runs · 4 Nov 08:00`. An ARPEGE tile also shows its forecast length, for example `ARPEGE 3 d · active`. Tap a row to zoom the map to that tile.
 
 | Button | Action |
 |---|---|

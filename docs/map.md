@@ -12,7 +12,7 @@
 - **Coastline**: grey land with a black shoreline, drawn from a bundled vector map, so no map tiles are needed and the map works offline.
 - **Place names**: small names of larger towns; more appear as you zoom in.
 - **Station dots**: orange dots are observation stations ([Stations](stations.md)); small when zoomed out, larger when zoomed in.
-- **Tile outlines**: the borders of your areas, with a number badge. Solid means active, dashed means paused or stopped. Blue is HARMONIE, green is ARPEGE, purple is ECMWF-IFS.
+- **Tile outlines**: the borders of your areas, with a number badge. Solid means active, dashed means paused or stopped. Blue is HARMONIE, pink is MEPS, green is ARPEGE, purple is ECMWF-IFS.
 
 Zoom runs from level 5 to 15. Drag to pan, pinch to zoom.
 
@@ -26,7 +26,7 @@ A tile whose newest run is more than 24 hours old fades to grey, fully grey at 4
 
 ## Two models together
 
-The finest model is drawn on top: ECMWF-IFS below ARPEGE below HARMONIE, so you see the fine model where it exists and the coarser ones around it. To look at a layer that is covered, hide the ones above it by tapping their names in the chart legend ([Charts](charts.md)).
+The finest model is drawn on top: ECMWF-IFS below ARPEGE below MEPS below HARMONIE, so you see the fine model where it exists and the coarser ones around it. To look at a layer that is covered, hide the ones above it by tapping their names in the chart legend ([Charts](charts.md)).
 
 ## Tools button
 

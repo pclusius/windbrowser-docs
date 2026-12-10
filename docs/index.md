@@ -1,7 +1,7 @@
 # WindBrowser
 
 <!-- version -->
-*This manual describes WindBrowser 1.0.217-beta.*
+*This manual describes WindBrowser 1.0.226-beta.*
 <!-- /version -->
 
 *Suomenkielinen ohje (PDF, Finnish manual): <https://pclusius.github.io/windbrowser-docs/WindBrowser-manual-fi.pdf>*
@@ -19,10 +19,11 @@ History exists only from the moment the app starts downloading, so add your area
 | Model | Resolution | Area size limit | Data per square degree and run |
 |---|---|---|---|
 | **HARMONIE** | fine (about 2.5 km) | 16 square degrees | about 385 kB |
+| **MEPS** (MET Norway) | fine (2.5 km) | 16 square degrees | about 240 kB |
 | **ARPEGE** (Météo-France) | medium (0.1 degree, about 11 km) | 400 square degrees | about 35 kB |
 | **ECMWF-IFS** | coarse (0.25 degree) | 1600 square degrees | about 2 kB |
 
-HARMONIE covers northern Europe. ARPEGE covers Europe and the Baltic and needs your own Météo-France key ([ARPEGE](arpege.md)). ECMWF-IFS works anywhere in the world. They can be combined: ECMWF-IFS under HARMONIE gives a wide overview with detail where you need it, and a third model shows how far the models agree.
+HARMONIE covers northern Europe, and so does MEPS, a related model of MET Norway that can differ from it, most over Norway and Denmark ([MEPS](meps.md)). ARPEGE covers Europe and the Baltic and needs your own Météo-France key ([ARPEGE](arpege.md)). ECMWF-IFS works anywhere in the world. They can be combined: ECMWF-IFS under HARMONIE gives a wide overview with detail where you need it, and a third model shows how far the models agree.
 
 ## How to read this manual
 
@@ -33,6 +34,7 @@ The chapters follow the order in which you will use the app:
 3. [Charts](charts.md): tap a point and compare runs.
 4. [Tiles](tiles.md): manage your areas.
 5. [ARPEGE and the key](arpege.md): Météo-France's model and its key.
+   [MEPS and the ensemble](meps.md): MET Norway's model and its ensemble band.
 6. [Stations](stations.md): observed wind.
 7. [Routing](routing.md): plan a passage on your own route, or let the app find the best route and departure.
 8. [Settings](settings.md)
