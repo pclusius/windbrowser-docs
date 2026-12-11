@@ -46,6 +46,17 @@ All windows end now, at the moment of the calculation (shown in the title), and 
 
 A point that is not a station has no measurements, so it shows only the model tables. Models that are hidden in the legend are still included.
 
+## The LEAD slider
+
+A very narrow vertical slider at the right edge of the charts, marked **LEAD**, chooses which runs the charts draw. The knob starts at the top, and the charts then show every kept run, as above.
+
+- **Top**: all kept runs.
+- **Second stop** (a clear distance below the top): only the newest run of each model, so the charts are uncluttered. Both stops hold the knob: you have to move the finger a little past one before the knob leaves it.
+- **Further down**: the scale is in days, from now back to the oldest run kept (the ticks are whole days). For each model only the newest run that is at least that many days old is drawn; a model with no run that old drops out of the charts and the legend. At the very bottom you see the oldest run kept.
+- **Double tap** the slider to go back to the top.
+
+The time axis and the speed scale stay as they were while you move the slider, so the lines can be compared by eye. The slider changes only the charts: the map, the readouts and the Evaluation pop-up still use all the runs.
+
 ## Zoom
 
 **Two fingers** zoom and pan the shared time axis. Speed rescales to what is in view and hourly ticks appear when zoomed in. **Tap for now** resets the axis.
