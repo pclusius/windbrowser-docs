@@ -18,7 +18,7 @@ History exists only from the moment the app starts downloading, so add your area
 
 | Model | Resolution | Area size limit | Data per square degree and run |
 |---|---|---|---|
-| **HARMONIE** | fine (about 2.5 km) | 16 square degrees | about 385 kB |
+| **HARMONIE** | fine (about 2.5 km) | 16 square degrees | about 485 kB |
 | **MEPS** (MET Norway) | fine (2.5 km) | 16 square degrees | about 240 kB |
 | **ARPEGE** (Météo-France) | medium (0.1 degree, about 11 km) | 400 square degrees | about 35 kB |
 | **ECMWF-IFS** | coarse (0.25 degree) | 1600 square degrees | about 2 kB |

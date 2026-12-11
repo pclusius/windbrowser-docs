@@ -10,7 +10,7 @@
 - **AIFS and ICON-EU**: with **AIFS and ICON-EU in the charts (Open-Meteo)** ticked in the menu, ECMWF-AIFS (orange) and ICON-EU (ochre) runs for the tapped place join the charts; see [AIFS and ICON-EU](open-meteo.md).
 - **Ensemble band**: with **MEPS ensemble spread in the charts** ticked in the menu, a pink shaded band shows the mean of the 30 MEPS members and one standard deviation on each side; see [MEPS](meps.md).
 - **Direction chart**: shown as dots, never lines, because 359 and 1 degrees are neighbours.
-- **Speed / Gust / Temp toggle**: small switch in the corner of the speed chart. Gust exists for HARMONIE, MEPS and ARPEGE and temperature (2 m air temperature, in °C) for ECMWF-IFS, MEPS and ARPEGE; each option is greyed out where no run has it. Choosing **Temp** also turns the map's colours to temperature (see [The map](map.md)). If you tap a point that no temperature forecast covers, the chart and the map go back to speed.
+- **Speed / Gust / Temp toggle**: small switch in the corner of the speed chart. Gust exists for HARMONIE, MEPS and ARPEGE and temperature (2 m air temperature, in °C) for HARMONIE, MEPS, ARPEGE and ECMWF-IFS (HARMONIE runs downloaded before build 227 have none); each option is greyed out where no run has it. Choosing **Temp** also turns the map's colours to temperature (see [The map](map.md)). If you tap a point that no temperature forecast covers, the chart and the map go back to speed.
 - **Observed wind** from a tapped station is drawn in orange. With **Temp** chosen it is the observed air temperature (FMI, SMHI, DMI and Marine Helsinki stations).
 
 If the runs lie close together the forecast is consistent. A wide fan means uncertainty.
