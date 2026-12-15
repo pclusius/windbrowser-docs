@@ -25,6 +25,7 @@ nav:
   - AIFS and ICON-EU: open-meteo.md
   - Routing: routing.md
   - Stations: stations.md
+  - Sync between devices: sync.md
   - Settings: settings.md
   - Updates and troubleshooting: updates.md
   - About and credits: about.md

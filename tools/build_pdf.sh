@@ -6,7 +6,7 @@
 #                                  the Finnish version line is edited by hand, see ohjeet.md)
 set -e
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
-PAGES="index.md first-start.md map.md charts.md tiles.md arpege.md meps.md open-meteo.md routing.md stations.md settings.md updates.md about.md"
+PAGES="index.md first-start.md map.md charts.md tiles.md arpege.md meps.md open-meteo.md routing.md stations.md sync.md settings.md updates.md about.md"
 PAGES_FI="index.md first-start.md map.md charts.md tiles.md arpege.md routing.md stations.md settings.md updates.md about.md"
 if [ "$1" = "fi" ]; then
   cd "$HERE/fi"
