@@ -16,7 +16,7 @@ Unlike FMI's models, Météo-France gives its data only to users who have **thei
 
 ## Enter the key in the app
 
-Menu → **ARPEGE key: not set…**, paste the key and press **Save**. The dialog shows how many characters it got and refuses a key that is clearly too short, which usually means it was cut when copied. After saving, the menu says **ARPEGE key: set…**; open it again to replace the key, or press **Remove** to delete it. If an ARPEGE tile is waiting, an update starts at once.
+Menu → **ARPEGE key: not set…**, paste the key and press **Save**. The dialog shows how many characters it got and refuses a key that is clearly too short, which usually means it was cut when copied. Instead of pasting, press **Import from a text file…** and choose a file that holds the key (for example one you saved on a computer and moved over, or one from Drive that has been downloaded to the device). The key fills the field; line breaks and spaces are removed, and quotes and a leading `apikey:` or `token=` are dropped. It is checked in the same way, so press **Save** when the dialog accepts it. After saving, the menu says **ARPEGE key: set…**; open it again to replace the key, or press **Remove** to delete it. If an ARPEGE tile is waiting, an update starts at once.
 
 ## Add an ARPEGE area
 

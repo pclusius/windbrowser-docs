@@ -14,7 +14,7 @@
 - **Station dots**: orange dots are observation stations ([Stations](stations.md)); small when zoomed out, larger when zoomed in.
 - **Tile outlines**: the borders of your areas, with a number badge. Solid means active, dashed means paused or stopped. Blue is HARMONIE, pink is MEPS, green is ARPEGE, purple is ECMWF-IFS.
 
-Zoom runs from level 5 to 15. Drag to pan, pinch to zoom.
+Zoom runs from level 5 to 15. Drag to pan, pinch to zoom. With a mouse, the wheel zooms about the pointer.
 
 ## The caption
 

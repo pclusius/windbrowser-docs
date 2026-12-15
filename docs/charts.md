@@ -62,6 +62,8 @@ The time axis and the speed scale stay as they were while you move the slider, s
 
 **Two fingers** zoom and pan the shared time axis. Speed rescales to what is in view and hourly ticks appear when zoomed in. **Tap for now** resets the axis.
 
+**With a mouse** (a tablet or phone with a mouse, or an Android emulator such as Waydroid): the **wheel** zooms the time axis about the pointer, and **Shift + drag** pans it. A plain drag still moves the cursor. The vertical scale is not changed by the wheel.
+
 ## Auto-advance
 
 The two arrows at the ends of the scrubber at the bottom of the map move the cursor, and so the map, forward or back by themselves: a quarter of an hour per quarter second, from the cursor (or from now) to the end of the stored forecasts. Pulling the scrubber's handle, the arrow again (it shows a pause sign while running) or two taps on the time box stop it ([The map](map.md)).
