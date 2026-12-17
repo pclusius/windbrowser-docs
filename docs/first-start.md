@@ -26,4 +26,4 @@ An area can hold at most 16 square degrees with HARMONIE or MEPS, 400 with ARPEG
 
 ## What happens next
 
-The app checks for a new forecast every hour in the background, and also when you bring it to the front (at most every 10 minutes). See [Updates](updates.md).
+The app checks for a new forecast every hour in the background, and also when you bring it to the front (at most every 30 minutes). See [Updates](updates.md).

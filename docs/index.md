@@ -1,7 +1,7 @@
 # WindBrowser
 
 <!-- version -->
-*This manual describes WindBrowser 1.0.240-beta.*
+*This manual describes WindBrowser 1.0.251-beta.*
 <!-- /version -->
 
 *Suomenkielinen ohje (PDF, Finnish manual): <https://pclusius.github.io/windbrowser-docs/WindBrowser-manual-fi.pdf>*
@@ -38,11 +38,12 @@ The chapters follow the order in which you will use the app:
    [AIFS and ICON-EU](open-meteo.md): two more models in the charts.
 6. [Stations](stations.md): observed wind.
 7. [Routing](routing.md): plan a passage on your own route, or let the app find the best route and departure.
-8. [Settings](settings.md)
-9. [Updates and troubleshooting](updates.md)
-10. [About and credits](about.md)
+8. [On a Linux computer](desktop.md): the same app on a laptop.
+9. [Settings](settings.md)
+10. [Updates and troubleshooting](updates.md)
+11. [About and credits](about.md)
 
-WindBrowser needs Android 10 or newer and works on phones and tablets.
+WindBrowser needs Android 10 or newer and works on phones and tablets. It also runs [on a Linux computer](desktop.md).
 
 !!! note
     The app is for use over the sea. Observation stations are a curated set of marine stations.

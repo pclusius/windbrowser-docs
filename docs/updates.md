@@ -3,7 +3,7 @@
 ## How updates work
 
 - A background job runs about **hourly** and updates every active tile.
-- The app also updates when you bring it to the front, at most every 10 minutes.
+- The app also updates when you bring it to the front, at most every 30 minutes.
 - Because Android may put the hourly job to sleep while the phone idles, an **alarm every hour** also asks for an update.
 - FMI keeps **only its latest run**, and the app takes only the newest run of ARPEGE too. A run missed because the phone was idle cannot be fetched later, so open the app now and then in the days before you need it.
 - A new ARPEGE run takes about three minutes to download, because Météo-France sends it in many small requests ([ARPEGE](arpege.md)).
